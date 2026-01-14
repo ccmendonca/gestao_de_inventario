@@ -32,9 +32,12 @@ public class EstadoDao {
     ResultSet rs = null;
     Boolean verifique = false;
 
-    public void dados(EstadoConservacao estadoConservacao, ResultSet rs) throws Exception {
-        estadoConservacao.setId(rs.getInt("codigo"));
-        estadoConservacao.setDescricao(rs.getString("descricao_estado"));
+    public void dados(EstadoConservacao estadoConservacao, ResultSet rs) {
+        try {
+            estadoConservacao.setId(rs.getInt("codigo"));
+            estadoConservacao.setDescricao(rs.getString("descricao_estado"));
+        } catch (SQLException e) {
+        }
     }
 
     public boolean guardar(EstadoConservacao estado) {
@@ -64,29 +67,28 @@ public class EstadoDao {
             ps = conn.prepareStatement(UPDATE);
             ps.setInt(1, estado.getId());
             ps.setString(2, estado.getDescricao());
-            
+
             int execute = ps.executeUpdate();
-            if(execute > 0){
+            if (execute > 0) {
                 System.out.println("Dados atualizados com sucesso!" + ps.getUpdateCount());
                 verifique = true;
             }
             return verifique;
-        
-        
-    } catch (SQLException e) {
-        String infor = e.getLocalizedMessage();
-        LOG.log(Level.SEVERE, e, () -> "Erro ao atualizar: {0}" + infor);
-        return false;
+
+        } catch (SQLException e) {
+            String infor = e.getLocalizedMessage();
+            LOG.log(Level.SEVERE, e, () -> "Erro ao atualizar: {0}" + infor);
+            return false;
+        }
     }
-    }
-    
-    public List<EstadoConservacao> buscarTudo() throws Exception{
+
+    public List<EstadoConservacao> buscarTudo() {
         List<EstadoConservacao> estados = new ArrayList<>();
         try {
             conn = DBConnection.getConexao();
             ps = conn.prepareCall(SELECT_ALL);
             rs = ps.executeQuery();
-            while(rs.next()){
+            while (rs.next()) {
                 EstadoConservacao estado = new EstadoConservacao();
                 dados(estado, rs);
                 estados.add(estado);
@@ -97,15 +99,15 @@ public class EstadoDao {
         }
         return estados;
     }
-    
-    public List<EstadoConservacao> buscarPorId(Integer valor) throws Exception{
+
+    public List<EstadoConservacao> buscarPorId(Integer valor){
         List<EstadoConservacao> estados = new ArrayList<>();
         try {
             conn = DBConnection.getConexao();
             ps = conn.prepareStatement(SELECT_BY_ID);
             ps.setInt(1, valor);
             rs = ps.executeQuery();
-            while(rs.next()){
+            while (rs.next()) {
                 EstadoConservacao estado = new EstadoConservacao();
                 dados(estado, rs);
                 estados.add(estado);

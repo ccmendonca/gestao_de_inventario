@@ -27,7 +27,7 @@ public class SectorBean implements Serializable {
     
     
     @PostConstruct
-    public void inicializar() throws Exception{
+    public void inicializar(){
         sectores = sectorDao.buscarTudo();
         sector = new Sector();
     }

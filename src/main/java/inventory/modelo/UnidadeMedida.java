@@ -9,7 +9,7 @@ import java.util.Objects;
  * @cláudiomendonça
  */
 public class UnidadeMedida implements Serializable {
-    @Serial
+  @Serial
     private static final long serialVersionUID = 1L;
     
     private Integer id;

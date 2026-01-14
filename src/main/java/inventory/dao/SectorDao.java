@@ -34,10 +34,13 @@ public class SectorDao {
     ResultSet rs = null;
     Boolean verifique = false;
     
-    public void dados(Sector sect, ResultSet rs) throws SQLException{
-        sect.setId(rs.getInt("codigo"));
+    public void dados(Sector sect, ResultSet rs){
+        try {
+              sect.setId(rs.getInt("codigo"));
         sect.setAbreviatura(rs.getString("abreviatura"));
         sect.setDescricao(rs.getString("nome"));
+        } catch (SQLException e) {
+        }
     }
     
     public boolean guardar(Sector sector){

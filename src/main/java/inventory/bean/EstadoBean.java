@@ -28,7 +28,7 @@ public class EstadoBean implements Serializable {
     
     
     @PostConstruct
-    public void inicializar() throws Exception{
+    public void inicializar(){
         estados = estadoDao.buscarTudo();
         estado = new EstadoConservacao();
     }

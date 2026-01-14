@@ -41,8 +41,9 @@ public class ItemDao {
     ResultSet rs = null;
     Boolean verifique = false;
     
-    public void dados(Item item, ResultSet rs) throws Exception{
-        item.setId(rs.getInt("codigo"));
+    public void dados(Item item, ResultSet rs){
+        try {
+             item.setId(rs.getInt("codigo"));
         item.setDescricao(rs.getString("descricao_item"));
         item.setQuantidade(rs.getInt("quantidade"));
         item.setPreco(rs.getDouble("preco"));
@@ -60,6 +61,8 @@ public class ItemDao {
         sect.setAbreviatura(rs.getString("abreviatura"));
         sect.setDescricao(rs.getString("nome"));
         item.setSector(sect);
+        } catch (SQLException e) {
+        }
         
 }
     
@@ -120,7 +123,7 @@ public class ItemDao {
         }
     }
 
-    public List<Item> buscarTudo() throws Exception {
+    public List<Item> buscarTudo(){
         List<Item> itens = new ArrayList<>();
         try {
             conn = DBConnection.getConexao();
@@ -138,7 +141,7 @@ public class ItemDao {
         return itens;
     }
     
-    public List<Item> buscarPorId(Integer valor) throws Exception {
+    public List<Item> buscarPorId(Integer valor){
         List<Item> itens = new ArrayList<>();
         try {
             conn = DBConnection.getConexao();
@@ -157,7 +160,7 @@ public class ItemDao {
         return itens;
     }
     
-    public List<Item> aleatorio(Object especifily) throws Exception {
+    public List<Item> aleatorio(Object especifily){
         List<Item> itens = new ArrayList<>();
         try {
             conn = DBConnection.getConexao();
