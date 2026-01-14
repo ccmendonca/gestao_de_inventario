@@ -1,0 +1,17 @@
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\modelo\Item.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\dao\ItemDao.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\bean\UnidadeBean.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\dao\UnidadeDao.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\connection\DBConnection.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\converter\ItemConverter.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\dao\EstadoDao.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\bean\SectorBean.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\modelo\UnidadeMedida.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\bean\EstadoBean.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\dao\SectorDao.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\bean\ItemBean.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\converter\SectorConverter.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\converter\UnidadeConverter.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\converter\EstadoConverter.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\modelo\Sector.java
+C:\Users\PC\Documents\NetBeansProjects\inventory_management\src\main\java\inventory\modelo\EstadoConservacao.java

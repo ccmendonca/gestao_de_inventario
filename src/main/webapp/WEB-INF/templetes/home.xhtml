@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8' ?> 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:ui="jakarta.faces.facelets"
+      xmlns:p="http://primefaces.org/ui"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+
+    <h:head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <h:outputStylesheet library="css" name="default.css"/>
+        <h:outputStylesheet library="css" name="cssLayout.css"/>
+        <title>Inventory Management</title>
+    </h:head>
+
+    <h:body>
+
+        <div id="top">
+            <ui:insert name="top">Top</ui:insert>
+
+
+            <b>
+                <font><h1>Gestão de Inventários - Centro de Formação São Domingos</h1></font>
+            </b>
+            <h:form id="top">
+                <p:growl id="messages" showDetail="true" showSummary="true" skipDetailIfEqualsSummary="true"/>
+                <center>
+                    <p:menubar hideDelay="1000">
+                        <p:submenu label="Itens">
+                            <p:menuitem value="Novo Item" icon="pi pi-list" outcome=""/>
+                            <p:submenu label="Consulta" icon="pi pi-search">
+                                <p:menuitem value="Por Nome" icon="pi pi-file-word" outcome=""/>
+                            </p:submenu>
+                        </p:submenu>
+
+                        <p:submenu label="Sectores" icon="pi pi-users">
+                            <p:menuitem value="Todos" icon="pi pi-list" outcome=""/>
+                            <p:submenu label="Consulta" icon="pi pi-search">
+                                <p:menuitem value="Por Nome" icon="pi pi-file-word" outcome=""/>
+                            </p:submenu>
+                        </p:submenu>
+
+                        <p:submenu label="Definções" icon="pi pi-book">
+                            <p:menuitem value="Geral" icon="pi pi-list" outcome="/listaunidades.xhtml"/>
+                        </p:submenu>
+                    </p:menubar>
+                </center>
+            </h:form>
+
+
+        </div>
+        <div>
+            <div id="content" class="left_content">
+                <ui:insert name="content">Content</ui:insert>
+
+            </div>
+        </div>
+        <div id="bottom">
+            <ui:insert name="bottom">Bottom</ui:insert>
+            <h:form>
+                <center>
+                    <font><h1>CFSD - O Seu Futuro passa por Aqui!</h1></font>
+                </center>
+            </h:form>
+
+        </div>
+
+    </h:body>
+
+</html>

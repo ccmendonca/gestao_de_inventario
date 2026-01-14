@@ -1,0 +1,17 @@
+inventory\bean\SectorBean.class
+inventory\converter\SectorConverter.class
+inventory\dao\EstadoDao.class
+inventory\converter\UnidadeConverter.class
+inventory\bean\ItemBean.class
+inventory\modelo\EstadoConservacao.class
+inventory\connection\DBConnection.class
+inventory\modelo\UnidadeMedida.class
+inventory\bean\EstadoBean.class
+inventory\bean\UnidadeBean.class
+inventory\dao\UnidadeDao.class
+inventory\dao\ItemDao.class
+inventory\converter\ItemConverter.class
+inventory\modelo\Item.class
+inventory\converter\EstadoConverter.class
+inventory\dao\SectorDao.class
+inventory\modelo\Sector.class
